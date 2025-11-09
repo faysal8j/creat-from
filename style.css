@@ -1,0 +1,18 @@
+fieldset{
+    margin-bottom: -13px;
+}
+
+.ok{
+    display: inline-block;
+}
+
+.gender{
+    margin-bottom: -2px;
+}
+.all{
+    display:  inline-block;
+    width: 50%;
+}
+.oky{
+    display: flex ;
+}
